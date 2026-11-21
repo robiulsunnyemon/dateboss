@@ -21,7 +21,13 @@
     "build:client-dashboard": "npm --prefix client-dashboard run build",
     "build": "npm run build:backend && npm run build:frontend && npm run build:dashboard && npm run build:client-dashboard"
   },
-  "keywords": ["dating", "typescript", "react", "express", "tailwind"],
+  "keywords": [
+    "dating",
+    "typescript",
+    "react",
+    "express",
+    "tailwind"
+  ],
   "author": "",
   "license": "MIT"
 }
