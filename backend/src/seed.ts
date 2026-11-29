@@ -675,16 +675,24 @@ async function main() {
 
   await prisma.subscriptionPlan.upsert({
     where: { code: 'HOST_PRO' },
-    update: {},
+    update: {
+      priceCents: 3000,
+      priceDisplay: '$30/Mo',
+      features: [
+        { icon: 'send', text: 'Extend invitations to verified Guests of Honor' },
+        { icon: 'crown', text: 'Gold crown on your profile' },
+        { icon: 'award', text: 'A reliability score that builds trust' },
+      ],
+    },
     create: {
       code: 'HOST_PRO',
       name: 'Host',
       tierLabel: 'Pro',
-      priceCents: 999,
-      priceDisplay: '$9.99/Mo',
+      priceCents: 3000,
+      priceDisplay: '$30/Mo',
       variant: 'host',
       features: [
-        { icon: 'send', text: 'Send offers to verified Guests of Honor' },
+        { icon: 'send', text: 'Extend invitations to verified Guests of Honor' },
         { icon: 'crown', text: 'Gold crown on your profile' },
         { icon: 'award', text: 'A reliability score that builds trust' },
       ],
