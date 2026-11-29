@@ -150,10 +150,11 @@ export const testimonials: Testimonial[] = [
   },
   {
     id: 't-3',
-    quote: 'Knowing exactly who is paying or splitting beforehand eliminated the weird bill-dance at dinner. Everything was transparent, respectful, and the venue was incredible.',
-    author: 'Emma & Liam',
+    quote: 'Instead of wasting weeks in awkward texting, setting up dates here is straightforward and intentional. You receive thoughtful invitations to wonderful venues with verified people. It makes dating exciting again.',
+    author: 'Emma Richardson',
     location: 'Chicago, IL',
-    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=120&auto=format&fit=crop&q=80',
+    avatar: '/assets/testimonial-3-avatar.jpg',
+    video: '/assets/testimonial-3.mp4',
     rating: 5,
     dateType: 'Italian Bistro'
   }

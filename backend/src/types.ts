@@ -43,6 +43,7 @@ export interface Testimonial {
   author: string;
   location: string;
   avatar: string;
+  video?: string;
   rating: number;
   dateType: string;
 }
