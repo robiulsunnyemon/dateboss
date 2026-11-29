@@ -58,6 +58,7 @@ export function LandingPage({
   const TESTIMONIAL_VIDEOS: (string | undefined)[] = [
     '/assets/testimonial-1.mp4',
     '/assets/testimonial-2.mp4',
+    '/assets/testimonial-3.mp4',
   ];
 
   const [testimonials, setTestimonials] = useState<
@@ -76,18 +77,19 @@ export function LandingPage({
       id: 2,
       video: '/assets/testimonial-2.mp4',
       quote:
-        '"An exceptional, easy-to-navigate platform that makes meeting generous and established local men completely stress-free. Backed by top-tier safety and verified profiles, I was reviewing tailored offers and arranging memorable dates within days. It delivers an effortless, premium dating experience from the very first step."',
+        '"An exceptional, easy-to-navigate platform that makes meeting generous and established local men completely stress-free. Backed by top-tier safety and verified profiles, I was reviewing tailored invitations and arranging memorable dates within days. It delivers an effortless, premium dating experience from the very first step."',
       name: 'Jessica Taylor',
       role: 'Member',
       avatar: '/assets/testimonial-2-avatar.jpg',
     },
     {
       id: 3,
+      video: '/assets/testimonial-3.mp4',
       quote:
-        '"The standout experience on thedateboss has been the prompt, dedicated support team. Whenever I had an inquiry, it was handled swiftly with genuine care and clear guidance. The platform truly honors its promise of fostering meaningful, high-caliber connections between like-minded individuals."',
-      name: 'Aissatou Balde',
-      role: 'Host',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80',
+        '"The standout experience on thedateboss has been how intentional and respectful everyone is. Instead of wasting weeks in awkward texting, you receive thoughtful invitations to wonderful places. It removes all the guesswork and makes dating exciting again."',
+      name: 'Emma Richardson',
+      role: 'Member',
+      avatar: '/assets/testimonial-3-avatar.jpg',
     },
   ]);
 
@@ -762,8 +764,8 @@ export function LandingPage({
           </h2>
         </div>
 
-        {/* VIDEO TESTIMONIALS GRID (1 column on mobile, 2 columns on md+) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+        {/* VIDEO TESTIMONIALS GRID (1 column on mobile, 2 columns on md, 3 columns on lg+) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {testimonials
             .filter((t) => Boolean(t.video))
             .map((t) => (
