@@ -492,7 +492,7 @@ export function ProfileView() {
               {profileData?.role === 'GUEST'
                 ? 'Complimentary'
                 : profileData?.subscription?.status === 'ACTIVE'
-                ? 'Host Pro ($9.99/Mo)'
+                ? 'Host Pro ($30/Mo)'
                 : 'Inactive'}
             </div>
             <div className="text-[11px] font-semibold text-emerald-700">

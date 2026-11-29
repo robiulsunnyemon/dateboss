@@ -5,6 +5,5 @@ dist
 client_meating/
 *.zip
 config.bat
-.env
 *.env
 IMG_9585*.mp4

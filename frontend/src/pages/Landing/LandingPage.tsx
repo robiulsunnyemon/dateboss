@@ -120,7 +120,7 @@ export function LandingPage({
     {
       question: '1. Do Guests Of Honor Ever Pay?',
       answer:
-        'Never. No plan, no card, no catch. Hosts carry a $9.99 monthly membership that keeps the community serious.',
+        'Never. No plan, no card, no catch. Hosts carry a $30 monthly membership that keeps the community serious.',
     },
     {
       question: '2. Is This An Escort Or Paid-Companionship Service?',

@@ -197,7 +197,7 @@ export function Step12WelcomeHost({
           </div>
 
           <div className="font-serif font-bold text-2xl sm:text-3xl text-[#16120F] mt-2 mb-3.5 tracking-tight">
-            {plan?.priceDisplay || '$9.99/Mo'}
+            {plan?.priceDisplay || '$30/Mo'}
           </div>
 
           {!hasActiveSubscription ? (

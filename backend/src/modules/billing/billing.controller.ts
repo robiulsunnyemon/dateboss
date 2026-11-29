@@ -35,7 +35,7 @@ export class BillingController {
     });
   }
 
-  // POST /api/billing/checkout - Create Stripe Checkout Session for Host Pro ($9.99/Mo)
+  // POST /api/billing/checkout - Create Stripe Checkout Session for Host Pro ($30/Mo)
   static async createCheckoutSession(req: Request, res: Response): Promise<void> {
     const userId = req.user!.id;
     const userEmail = req.user!.email;
@@ -57,7 +57,7 @@ export class BillingController {
       where: { variant: 'host', isActive: true },
     });
 
-    const unitAmount = hostPlan?.priceCents ?? 999;
+    const unitAmount = hostPlan?.priceCents ?? 3000;
     const clientUrl = process.env.CLIENT_URL || 'http://localhost:3000';
 
     const session = await stripe.checkout.sessions.create({

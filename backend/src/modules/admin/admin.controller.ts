@@ -117,7 +117,7 @@ export class AdminController {
       }),
     ]);
 
-    const monthlyRevenueUsd = Math.round(totalHosts * 9.99 * 100) / 100;
+    const monthlyRevenueUsd = Math.round(totalHosts * 30 * 100) / 100;
 
     res.json({
       success: true,
